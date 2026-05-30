@@ -26,22 +26,6 @@ Opens at **http://localhost:3000** — live reloads as you edit ✨
 
 ---
 
-## 📁 Add Your Photos & Music
-
-### Photos
-Drop your images into `/public/images/` and name them:
-
-| File | Used In |
-|------|---------|
-| `him1.jpg` `him2.jpg` `him3.jpg` | Hero slideshow |
-| `bday1.jpg` `bday2.jpg` `bday3.jpg` | "The Man You Are" section |
-| `golf1.jpg` `golf2.jpg` `golf3.jpg` | Golf cards |
-| `us1.jpg` … `us8.jpg` | "Our Story" gallery |
-
-**Any format works:** .jpg, .jpeg, .png, .webp
-
-### Music
-Drop your MP3 into `/public/music/` named `our-song.mp3`
 
 ---
 
