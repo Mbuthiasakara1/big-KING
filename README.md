@@ -59,28 +59,6 @@ Drop your MP3 into `/public/music/` named `our-song.mp3`
 
 ---
 
-## 🚀 Deploy to Netlify (Free)
-
-### Option A — Drag & Drop (easiest)
-1. Run `npm run build` — creates a `/build` folder
-2. Go to [netlify.com](https://netlify.com) → login
-3. Drag the `/build` folder onto the Netlify dashboard
-4. Done! You get a live URL instantly.
-
-### Option B — Netlify CLI (from VS Code terminal)
-```bash
-npm run build
-npx netlify-cli deploy --dir build --prod
-```
-
-### Option C — Deploy to Vercel
-```bash
-npm install -g vercel
-vercel --prod
-```
-Follow the prompts — it auto-detects React.
-
----
 
 ## 🎨 Colour Reference
 
